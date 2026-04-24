@@ -1,0 +1,29 @@
+<!-- Declares the document type as HTML5 -->
+<!DOCTYPE HTML>
+<head>
+    <!-- Sets the title that appears in the browser tab -->
+    <title>Coin Flip</title>
+    <!-- Links to the external JavaScript file where game logic lives -->
+    <script src="gamev2js.js"></script>
+    <link rel="stylesheet" href="gamev2.css">
+</head>
+<body>
+    <!-- The main heading for the Casino -->
+    <h1>D's Casino</h1>
+    <p>Risk your Pennies!</p>
+    
+    <!-- Button that triggers the playGame() function in code.js when clicked -->
+     <div class = "button">
+        <!-- launches the play game .js script -->
+        <button class = "btn btn-play" type = "button" onclick="playGame()">Flip the Coin!</button>
+    </div>
+    <!-- Empty div where JavaScript will display the results using .innerHTML -->
+     <div id="game-output"></div>
+     <div class = "button">
+        <!-- button to return home -->
+        <button class = "btn btn-returnHome" type = "button" onclick = "window.location.href='new primary.html'">Home</button>
+     </div>
+    <nav>
+        <br>
+</body>
+</html>

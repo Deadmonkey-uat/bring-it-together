@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This is my new document</title>
+    <link rel="stylesheet" href="new primary.css">
+    <script src="new primary.js"></script>
+</head>
+<body>
+<h1>Welcome to my NEW CSC102 Home Page</h1>
+    <button id="darkBtn" onclick="toggleDark()">Dark to Light</button>
+<!-- adds in the navigation buttons for the different webpages -->
+<nav>
+    <!-- navigate to boards page -->
+    <a href="boards.html">Boards</a>
+    <!-- space between -->
+    <br>
+    <!-- navigate to games page -->
+    <a href="gamev2.html">Game</a>
+    <!-- space between -->
+    <br>
+    <!-- navigate to strings page -->
+    <a href="strings.html">Palindrome Checker</a>
+</nav>
+<!-- adds a holder for the image so I can manipulate it easier, allows .css to manipulate -->
+<div class="meme-container">
+    <!-- moveImage connect to .js -->
+        <img id="moveImage" src="meme.jpg" alt="Meme Image">
+<!-- adds the start and stop buttons so they are in a row -->
+    <div class="button-row">
+        <!-- .js can allow button to start -->
+        <button onclick="startMove()">Start</button>
+        <!-- .js allows button to stop -->
+        <button onclick="stopMove()">Stop</button>
+    </div>
+</div>
+<!-- creates a block that pops up at beginning.  needed to restrict access -->
+<div id="ageGate">
+    <!-- creates the gate box -->
+    <div class="gate-box">
+        <!-- gives instruction -->
+        <h2>Enter Your Date of Birth</h2>
+        <!-- place to enter the information -->
+        <input type="date" id="gateDob">
+        <!-- space -->
+        <br>
+        <!-- space -->
+        <br>
+        <!-- created button to send info that was entered -->
+        <button onclick="verifyAge()">Enter</button>
+        <!-- gives the result message -->
+        <p id="gateMessage"></p>
+    </div>
+</div>
+<!-- adding sound file for bounce -->
+<audio id="bounceSound" src="bong.wav" preload="auto"></audio>
+<!-- adding sound for stop and start buttons being clicked -->
+<audio id="clickSound" src="click.mp3" preload="auto"></audio>
+<!-- add the woohoo sound -->
+<audio id="woohooSound" src="woohoo.ogg" preload="auto"></audio>
+<!-- add the negative sound -->
+<audio id="negativeSound" src="negative.wav" perload="auto"></audio>
+</body>
+</html>

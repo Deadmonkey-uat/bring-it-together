@@ -1,0 +1,170 @@
+/* this gives the style of the font and writing */
+body {
+    /* what font? */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* how big? */
+    font-size: 20px;
+    /* what color font? */
+    color: #8a2be2;
+    /* sets the body so it is the height of the screen */
+    min-height: 100vh;
+/* gives the background its colors*/
+    background-image: 
+        linear-gradient(to bottom, rgba(255,140,0,0.8), rgba(0,128,0,0.6)),
+        /* this is the logo and its formatting */
+        url("DnAsLogo.jpg");
+/* this allows me to use 2 background elements.  one is the logo and the other the color gradient */
+    /* how big each background element is.  cover is for the gradient to cover all and the numbers set the logo size */
+    background-size: cover, 250px 250px;
+    /* positions each background element */
+    background-position: center, top left;
+    /* elements do not repeat */
+    background-repeat: no-repeat, no-repeat;
+}
+/* this formats the container that holds the meme image */
+.meme-container {
+    /* centers content within the container */
+    text-align: center;
+    /* distance from the top */
+    margin-top: 40px;
+    /* distance from the sides */
+    margin-left: 50px; 
+    /* calculates the size of the image, helps prevent it from overlapping the side bar */
+    width: calc(100% - 200px);
+}
+/* this formats the image itself within the meme container */
+.meme-container img {
+    /* how wide is it */
+    width: 300px;
+    /* blocks can be centered in the margins */
+    display: block;
+    /* centers the block in the margins */
+    margin: 0 auto;
+}
+/* formats the button */
+.meme-container button {
+    /* distance from the top */
+    margin-top: 15px;
+}
+/* general formatting for buttons */
+button {
+    /* color of the buttons */
+    background-color: #8a2be2;
+    /* color of the text */
+    color: white;
+    /* internal space of buttons */
+    padding: 10px 20px;
+    /* removes default border */
+    border: none;
+    /* gives buttons a rounded corner */
+    border-radius: 5px;
+    /* changes the cursor to the hand, indication you can interact */
+    cursor: pointer;
+}
+/* navigation sidebar */
+nav {
+    /* height of sidebar */
+    height: 600px;
+    /* width of sidebar */
+    width: 200px;
+    /* pushes sidebar to the left and causes other stuff to be to the right */
+    float: left;
+    /* space inside */
+    padding: 5px;
+    /* how tall each line is */
+    line-height: 30px;
+}
+/* this formats the heading */
+h1 {
+    /* aligns the words in the center */
+    text-align: center;
+    /* colors the wording */
+    background: linear-gradient(to right, white, orange, purple, blue);
+    /* formats only the background of the wording */
+    -webkit-background-clip: text;
+    /* makes the normal color of the wording invisible */
+    -webkit-text-fill-color: transparent;
+    /* formats the outline around the wording */
+    -webkit-text-stroke: 2px black;
+    /* adds a shadow to the wording */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+#moveImage {
+    /* allows he image to be moved */
+    position: relative;
+    /* keeps the size consistant */
+    width: 300px;
+    /* starting position */
+    left: 0;
+}
+
+
+.button-row {
+    /* sets the container holding the start/stop buttons into a flexbox */
+    display: flex;
+    /* centers the buttons */
+    justify-content: center;
+    /* sets the space between buttons */
+    gap: 10px;
+    /* sets the distance from the image */
+    margin-top: 15px;
+}
+#darkBtn {
+    /* dark button position will be fixed */
+    position: fixed;
+    /* location top to bottom */
+    bottom: 20px;
+    /* location left to right */
+    right: 20px;
+}
+
+.dark-mode {
+    /* sets the background color to black.  !important overrides all other background formatting */
+    background: black !important;
+    /* text color */
+    color: white;
+}
+/* gormat of button */
+.dark-mode #darkBtn {
+    /* changes color depending on background */
+    background-color: white;
+    /* changes color of text */
+    color: black;
+}
+/* creates a full screen that blocks access until the correct key is entered */
+#ageGate {
+    /* position is a fixed position */
+    position: fixed;
+    /* margin to the top */
+    top: 0;
+    /* margin left/right */
+    left: 0;
+    /* how high */
+    width: 100%;
+    /* how wide */
+    height: 100%;
+    /* background color */
+    background: rgba(0,0,0,0.9);
+    /* text color */
+    color: white;
+    /* changes inside of box to be a flexbox */
+    display: flex;
+    /* centers content */
+    justify-content: center;
+    /* aligns content */
+    align-items: center;
+    /* sets this on top of everything else */
+    z-index: 9999;
+}
+/* styles the popup box */
+.gate-box {
+    /* background color */
+    background: #222;
+    /* size inside */
+    padding: 30px;
+    /* how far away from edges everything is */
+    border-radius: 10px;
+    /* sets text to center */
+    text-align: center;
+}
